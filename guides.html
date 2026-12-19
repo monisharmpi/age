@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Farming Guides | Agri Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Agri Hub","description":"Step-by-step educational farming guides and tutorials."}</script>
+</head>
+
+<body class="min-vh-100 d-flex flex-column">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container"><a class="navbar-brand fw-bold" href="index.html">Agri Hub</a><button
+                class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav"
+                aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guides.html">Farming Guides</a></li>
+                    <li class="nav-item"><a class="nav-link" href="crops.html">Crop Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pest-control.html">Pest Control</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Experts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-success text-white py-5">
+            <div class="container">
+                <h1>Farming Guides</h1>
+                <p class="lead mb-0">Step-by-step learning resources for common farming activities.</p>
+            </div>
+        </section>
+        <section class="container py-5">
+            <div class="row align-items-end g-3 mb-4">
+                <div class="col-md-8">
+                    <h2>Guides and Tutorials</h2>
+                    <p class="text-secondary mb-0">Filter guides by farming activity.</p>
+                </div>
+                <div class="col-md-4"><label for="guideFilter" class="form-label">Category</label><select
+                        id="guideFilter" class="form-select">
+                        <option value="all">All guides</option>
+                        <option value="soil">Soil preparation</option>
+                        <option value="planting">Planting</option>
+                        <option value="care">Crop care</option>
+                        <option value="harvest">Harvesting</option>
+                    </select></div>
+            </div>
+            <div class="row g-4" id="guideList">
+                <div class="col-md-6 guide-card" data-category="soil">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-success mb-2">Soil preparation</span>
+                            <h3 class="h5">Preparing the Field</h3>
+                            <ol>
+                                <li>Clear unwanted debris.</li>
+                                <li>Check soil texture and drainage.</li>
+                                <li>Prepare land for the selected crop.</li>
+                                <li>Use soil-test information for nutrient planning.</li>
+                            </ol>
+                            <p><strong>Tip:</strong> Avoid working very wet soil if it may cause compaction.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 guide-card" data-category="planting">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-success mb-2">Planting</span>
+                            <h3 class="h5">Selecting Seeds and Planting</h3>
+                            <ol>
+                                <li>Choose a variety suitable for season and location.</li>
+                                <li>Use healthy seed from a reliable source.</li>
+                                <li>Follow locally recommended spacing and depth.</li>
+                                <li>Record planting dates and variety details.</li>
+                            </ol>
+                            <p><strong>Tip:</strong> Check local advice for the correct planting window.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 guide-card" data-category="care">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-success mb-2">Crop care</span>
+                            <h3 class="h5">Water and Crop Monitoring</h3>
+                            <ol>
+                                <li>Observe soil moisture and plant condition.</li>
+                                <li>Water according to crop stage and local conditions.</li>
+                                <li>Keep field channels clear where appropriate.</li>
+                                <li>Record unusual symptoms and seek advice early.</li>
+                            </ol>
+                            <p><strong>Tip:</strong> Avoid both waterlogging and unnecessary watering.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 guide-card" data-category="harvest">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-success mb-2">Harvesting</span>
+                            <h3 class="h5">Harvest and Storage Basics</h3>
+                            <ol>
+                                <li>Check maturity using crop-specific guidance.</li>
+                                <li>Harvest in suitable weather when possible.</li>
+                                <li>Separate damaged produce from healthy produce.</li>
+                                <li>Dry and store produce in clean, suitable facilities.</li>
+                            </ol>
+                            <p><strong>Tip:</strong> Keep storage areas clean, dry and protected.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="alert alert-info mt-4">These are general educational steps. Crop variety, season, soil and local
+                weather can change best practice.</div>
+        </section>
+        <section class="bg-light py-5">
+            <div class="container">
+                <h2>Guides by Farming Method</h2>
+                <div class="row g-3 mt-1">
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h5">Traditional Practices</h3>
+                            <p>Learn local methods and compare them with current extension recommendations.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h5">Sustainable Farming</h3>
+                            <p>Explore soil care, crop rotation, composting and responsible resource use.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h5">Seasonal Planning</h3>
+                            <p>Plan activities around local seasons and reliable weather information.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="fw-semibold mb-1">Agri Hub — Agricultural Information Hub</p>
+            <p class="small mb-1">Learning resources for farmers and agriculture enthusiasts.</p>
+            <p class="small mb-0">© <span id="currentYear"></span> Agri Hub · <span id="liveDateTime">Loading...</span>
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

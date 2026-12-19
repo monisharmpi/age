@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crop Details | Agri Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Agri Hub","description":"Crop categories, cultivation information, soil needs, harvesting and uses."}</script>
+</head>
+
+<body class="min-vh-100 d-flex flex-column">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container"><a class="navbar-brand fw-bold" href="index.html">Agri Hub</a><button
+                class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav"
+                aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guides.html">Farming Guides</a></li>
+                    <li class="nav-item"><a class="nav-link" href="crops.html">Crop Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pest-control.html">Pest Control</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Experts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-success text-white py-5">
+            <div class="container">
+                <h1>Crop Details</h1>
+                <p class="lead mb-0">Explore major crop categories and cultivation basics.</p>
+            </div>
+        </section>
+        <section class="container py-5">
+            <h2 class="mb-4">Major Crop Categories</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100"><img class="card-img-top"
+                            src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=80"
+                            alt="Grain crop field">
+                        <div class="card-body">
+                            <h3 class="h4">Grains</h3>
+                            <p>Rice, wheat and maize. Varieties and cultivation schedules differ by region.</p><button
+                                class="btn btn-success" data-bs-toggle="modal" data-bs-target="#grainModal">View Crop
+                                Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100"><img class="card-img-top"
+                            src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=80"
+                            alt="Fresh fruits">
+                        <div class="card-body">
+                            <h3 class="h4">Fruits</h3>
+                            <p>Mango, banana, guava and jackfruit. Orchard care depends on variety and climate.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#fruitModal">View
+                                Crop Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100"><img class="card-img-top"
+                            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=80"
+                            alt="Fresh vegetables">
+                        <div class="card-body">
+                            <h3 class="h4">Vegetables</h3>
+                            <p>Tomato, brinjal, okra and leafy vegetables. Timely care supports healthy growth.</p>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#vegetableModal">View
+                                Crop Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100"><img class="card-img-top"
+                            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"
+                            alt="Agricultural field">
+                        <div class="card-body">
+                            <h3 class="h4">Cash Crops</h3>
+                            <p>Jute, tea and sugarcane. Market needs and local growing conditions matter.</p><button
+                                class="btn btn-success" data-bs-toggle="modal" data-bs-target="#cashModal">View Crop
+                                Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="modal fade" id="grainModal" tabindex="-1" aria-labelledby="grainTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="grainTitle">Grain Profile — Rice</h2><button class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Varieties:</strong> Select locally recommended varieties for season and location.</p>
+                        <p><strong>Soil:</strong> Many rice systems use soils that retain water; requirements vary by
+                            system.</p>
+                        <p><strong>Cultivation:</strong> Land preparation, seeding and water management depend on the
+                            rice system.</p>
+                        <p><strong>Harvest:</strong> Harvest at suitable maturity according to local guidance.</p>
+                        <p><strong>Nutrition and uses:</strong> Rice is a major source of dietary energy and a staple
+                            food.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="fruitModal" tabindex="-1" aria-labelledby="fruitTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="fruitTitle">Fruit Profile — Mango</h2><button class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Varieties:</strong> Choose varieties suited to local climate and market needs.</p>
+                        <p><strong>Soil:</strong> Well-drained soil is generally important for orchard health.</p>
+                        <p><strong>Cultivation:</strong> Use healthy planting material and local orchard-care advice.
+                        </p>
+                        <p><strong>Harvest:</strong> Assess maturity using variety-specific indicators.</p>
+                        <p><strong>Nutrition and uses:</strong> Mango provides vitamins and is eaten fresh or processed.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="vegetableModal" tabindex="-1" aria-labelledby="vegetableTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="vegetableTitle">Vegetable Profile — Tomato</h2><button
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Varieties:</strong> Select varieties recommended for the growing season.</p>
+                        <p><strong>Soil:</strong> Fertile, well-drained soil is commonly preferred.</p>
+                        <p><strong>Cultivation:</strong> Use healthy seedlings, suitable spacing and support where
+                            needed.</p>
+                        <p><strong>Harvest:</strong> Pick at the maturity stage required for intended use.</p>
+                        <p><strong>Nutrition and uses:</strong> Tomato contains vitamins and is used in cooking and
+                            processing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="cashModal" tabindex="-1" aria-labelledby="cashTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="cashTitle">Cash Crop Profile — Jute</h2><button
+                            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Varieties:</strong> Use varieties recommended by local agricultural authorities.</p>
+                        <p><strong>Soil:</strong> Soil and moisture needs depend on type and local conditions.</p>
+                        <p><strong>Cultivation:</strong> Follow local recommendations for sowing and field care.</p>
+                        <p><strong>Harvest:</strong> Harvest at the locally recommended stage for fibre quality.</p>
+                        <p><strong>Uses:</strong> Jute fibre is used for sacks, ropes and other products.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section class="bg-light py-5">
+            <div class="container">
+                <h2>Understanding Crop Nutrition</h2>
+                <p class="mb-0">Nutritional values vary by variety, maturity and preparation. This hub gives general
+                    descriptions rather than laboratory measurements. Consult trusted food-composition references for
+                    exact values.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="fw-semibold mb-1">Agri Hub — Agricultural Information Hub</p>
+            <p class="small mb-1">Learning resources for farmers and agriculture enthusiasts.</p>
+            <p class="small mb-0">© <span id="currentYear"></span> Agri Hub · <span id="liveDateTime">Loading...</span>
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
